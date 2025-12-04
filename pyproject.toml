@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scaffolder-pedagogique"
+version = "2.0.0"
+description = "Générateur de structure LaTeX pour supports pédagogiques"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Projet supports_latex"},
+]
+keywords = ["latex", "education", "scaffolder", "pedagogique", "generator"]
+
+[project.scripts]
+scaffolder = "scaffolder.cli:main"
+
+[tool.setuptools]
+packages = ["scaffolder"]
